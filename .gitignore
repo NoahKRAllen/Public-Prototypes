@@ -1,0 +1,2 @@
+# Builds are uploaded as zip files on the Releases page, because Git would keep every old build forever
+/*/
