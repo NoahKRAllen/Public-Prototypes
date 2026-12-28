@@ -14,4 +14,4 @@ The builds are for Windows and aren't signed, so Windows may show a "Windows pro
 
 | Game | Newest build |
 | --- | --- |
-| Protectorate Mercenaries | M2 prototype, playtest 2 |
+| Protectorate Mercenaries | M3 prototype |
