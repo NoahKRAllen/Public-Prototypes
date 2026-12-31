@@ -14,4 +14,4 @@ The builds are for Windows and aren't signed, so Windows may show a "Windows pro
 
 | Game | Newest build |
 | --- | --- |
-| Protectorate Mercenaries | M4 prototype |
+| Protectorate Mercenaries | M4 prototype, update 0.4.1 |
